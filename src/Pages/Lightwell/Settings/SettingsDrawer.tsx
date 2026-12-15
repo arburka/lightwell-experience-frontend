@@ -218,7 +218,7 @@ const SettingsDrawer = ({ children }: SettingsDrawerProps) => {
             <h3 className={classes.sectionTitle}>User Settings</h3>
             <ul className={classes.sectionList}>
               <NavButton section='appearance'>Appearance</NavButton>
-              <NavButton section='alert-manager'>Alert Manager</NavButton>
+              <NavButton section='alert-manager'>Notifications</NavButton>
               <NavButton section='service-accounts'>Service Accounts &amp; Tokens</NavButton>
               <NavLink href='https://www.redhat.com/wapps/ugc/protected/personalInfo.html'>
                 Edit profile
